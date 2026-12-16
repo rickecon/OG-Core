@@ -51,7 +51,5 @@ ogcore/tests/OUTPUT_REFORM/*
 regression/OUTPUT_BASELINE/*
 regression/OUTPUT_REFORM*
 .vscode/
-.claude/*
-!.claude/skills/
 *default.profraw
 *un_api_token.txt
