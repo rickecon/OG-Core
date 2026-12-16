@@ -1,0 +1,8 @@
+# Ruff settings for the Claude skills. Same rules as OG-Core (pyproject.toml),
+# except the scripts vendored unchanged from EAPD-DRB/Model-tools, which follow
+# that repo's style and are kept byte-identical so they can be re-synced.
+extend = "../../pyproject.toml"
+extend-exclude = [
+    "og-run/scripts/preflight.py",
+    "og-scenario-report/scripts/scenario_report.py",
+]
