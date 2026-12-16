@@ -24,7 +24,7 @@ To use a skill in another repository (a country repo), copy its folder into that
 
 ## Where the content comes from
 
-- The first five skills come from [EAPD-DRB/Model-tools](https://github.com/EAPD-DRB/Model-tools)
+- The first five skills come from [EAPD-DRB/Model-tools](https://github.com/EAPD-DRB/Model-tools) created and maintained by Marcelo LaFleur (@marcelolafleur)
   (`skills/og-*`, commit b9c3ead, 2026-12-14). Their text is unchanged except for a section at the
   end of each `SKILL.md` headed "Additions in OG-Core", so they can be re-synced.
 - Lessons by country (`og-country-calibration/references/lessons/`) cover the Model-tools set
@@ -50,5 +50,4 @@ To use a skill in another repository (a country repo), copy its folder into that
   "Additions in OG-Core" sections and the added lessons (`git diff` shows them).
 - **New lessons** go into the country's lessons file in the format the file uses, with a line in
   `lessons/INDEX.md`. Send general ones back to Model-tools too.
-- **Checks:** `python -m pytest .claude/skills -q` runs the skills' own script tests (CI does not
-  collect them; `testpaths` is `tests/`). `ruff` lints them through `.claude/skills/ruff.toml`.
+- **Checks:** `python -m pytest .claude/skills -q` runs the skills' own script tests (CI does not collect them; `testpaths` is `tests/`). `ruff` lints them through the instructions in `pyproject.toml`.
